@@ -8,13 +8,10 @@ game-owned bindings.
 
 ## Install
 
-```sh
-zengy add ../../packages/gameplay-interaction   # local path, relative to the project
-```
-
 Source: <https://github.com/zengyengine/gameplay-interaction>, release `v0.1.0`, built for Zengy SDK 0.3.0.
-The `build.zig.zon` pins the SDK by URL and hash; do not change the pin in a consumer. Registry installation
-appears once the official catalog includes this release. Until then, add it from a local checkout.
+
+Registry installation (`zengy add gameplay-interaction`) is available once the official catalog includes this release.
+The package's `build.zig.zon` pins the SDK by URL and hash; do not change that pin in a consumer.
 
 ## Concepts
 
