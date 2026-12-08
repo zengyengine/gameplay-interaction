@@ -10,7 +10,16 @@ game-owned bindings.
 
 Source: <https://github.com/zengyengine/gameplay-interaction>, release `v0.1.0`, built for Zengy SDK 0.3.0.
 
-Registry installation (`zengy add gameplay-interaction`) is available once the official catalog includes this release.
+Add the release as a Zig dependency in your `build.zig.zon`:
+
+```zig
+.gameplay_interaction = .{
+    .url = "https://github.com/zengyengine/gameplay-interaction/archive/caaae473d8afb104ffd0a3a95833e9e104943ef4.tar.gz",
+    .hash = "gameplay_interaction-0.1.0-QYxa5xrIAAAVd_F2ETIOodjTJdbXBYScfis8baeyejt1",
+},
+```
+
+This package is not in the official registry catalog, so `zengy add gameplay-interaction` does not find it by name.
 The package's `build.zig.zon` pins the SDK by URL and hash; do not change that pin in a consumer.
 
 ## Concepts
